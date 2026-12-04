@@ -1,0 +1,3 @@
+ap=ap_int,ap_sda,ap_scl
+bq=bq_int,bq_scl
+usb=usb_p,usb_n

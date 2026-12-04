@@ -1,0 +1,6 @@
+ap=ap_int,ap_sda,ap_scl
+bq=bq_int,bq_scl
+sw=sw_en,sw_diag,sw_flt
+tb=stby,ain1,ain2,tb_pwm
+usb=usb_p,usb_n
+vn=vn_ina,vn_enda,vn_pwm,vn_inb,vn_endb,vn_dis,vn_cs
