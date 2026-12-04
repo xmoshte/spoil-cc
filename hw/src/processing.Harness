@@ -1,5 +1,5 @@
 ap=ap_int,ap_sda,ap_scl
-bq=bq_int,bq_scl
+bq=bq_int,bq_sda,bq_scl
 sw=sw_en,sw_diag,sw_flt
 tb=stby,ain1,ain2,tb_pwm
 usb=usb_p,usb_n
